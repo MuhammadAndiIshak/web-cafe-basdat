@@ -2,15 +2,18 @@
 
 **KoTemu** (Kopi & Temu Kota Palu) adalah sistem informasi geografis berbasis web interaktif untuk memetakan persebaran kafe dan kedai kopi di seluruh wilayah Kota Palu menggunakan **Peta Citra Satelit Resolusi Tinggi**. Proyek ini dikembangkan dengan menerapkan pendekatan **SDLC (Software Development Life Cycle) Model Waterfall**, memenuhi **3 Unsur Spasial Utama GIS (Point, Line, Polygon Batas Kota)**, dan terintegrasi dengan **Firebase Cloud Firestore** sebagai basis data terpusat.
 
-🌐 **Website Live Deployed:** [https://47ae161ac8441f.app.lhr.life](https://47ae161ac8441f.app.lhr.life)  
 📂 **Direktori Proyek:** `D:\Tugas dan Projeck kiyull\TUBES RPL dan GIS\RPL`
 
 ---
 
-## 👥 Tim Pengembang (Kelompok 5)
-- **Muhammad Zakiyullah** (F5512530107)
-- **Fardan Yudhistira** (F5512520080)
-- **Hasan Aqsah** (F5512520093)
+## Identitas Kelompok 3
+* **Muhammad Andi Ishak** – F5512530105
+* **Muhammad Zakiyullah** – F5512530107
+* **Hylmi Afrah** – F5512520092
+* **Bayu Jaladara** – F5512520097
+
+## Link Website (Live Deployment)
+https://muhammadandiishak.github.io/web-cafe-basdat/
 
 **Dosen Pengampu:** Dr. Deny Wiria Nugraha, S.T., M.Eng.  
 **Program Studi:** Teknik Informatika, Universitas Tadulako
